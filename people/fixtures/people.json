@@ -1,0 +1,22 @@
+[
+  {
+    "model": "people.person",
+    "pk": 1,
+    "fields": {
+      "name": "Магомед",
+      "city": "Алматы",
+      "salary": "300000.00",
+      "balance": "100000.00"
+    }
+  },
+  {
+    "model": "people.person",
+    "pk": 2,
+    "fields": {
+      "name": "Айгерим",
+      "city": "Алматы",
+      "salary": "500000.00",
+      "balance": "335000.00"
+    }
+  }
+]
